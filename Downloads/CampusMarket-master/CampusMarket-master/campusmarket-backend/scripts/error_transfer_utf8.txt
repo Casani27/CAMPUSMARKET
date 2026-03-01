@@ -1,0 +1,15 @@
+{
+  "stack": "error: insert or update on table \"producto\" violates foreign key constraint \"producto_ID_Vendedor_fkey\"\n    at C:\\Users\\danie\\Downloads\\CampusMarket-master\\CampusMarket-master\\campusmarket-backend\\node_modules\\pg\\lib\\client.js:624:17\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async updateProducts (C:\\Users\\danie\\Downloads\\CampusMarket-master\\CampusMarket-master\\campusmarket-backend\\scripts\\transfer_products.js:16:21)",
+  "message": "insert or update on table \"producto\" violates foreign key constraint \"producto_ID_Vendedor_fkey\"",
+  "length": 269,
+  "name": "error",
+  "severity": "ERROR",
+  "code": "23503",
+  "detail": "Key (ID_Vendedor)=(2) is not present in table \"vendedor\".",
+  "schema": "public",
+  "table": "producto",
+  "constraint": "producto_ID_Vendedor_fkey",
+  "file": "ri_triggers.c",
+  "line": "2599",
+  "routine": "ri_ReportViolation"
+}

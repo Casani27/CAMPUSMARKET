@@ -1,0 +1,10 @@
+ID_Producto : integer
+ID_Vendedor : integer
+ID_Categoria : integer
+Nombre : text
+Descripcion : text
+Precio : numeric
+Stock : integer
+Imagen_URL : text
+Activo : boolean
+Fecha_Creacion : timestamp without time zone

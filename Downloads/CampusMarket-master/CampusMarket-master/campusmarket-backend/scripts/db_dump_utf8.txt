@@ -1,0 +1,7 @@
+Total usuarios en 'usuario': 3
+
+1 | Jorge | jorge@gmail.com | Comprador
+2 | Daniela | daniela@gmail.com | Vendedor
+3 | Norma | admin@gmail.com | Administrador
+
+Tablas en public: usuario, vendedor, categoria, ubicacion_entrega, pedido, detalle_pedido, encuentro, notificacion, favoritos, carrito, calificacion, calificacion_producto, historial_pedido, producto, reporte

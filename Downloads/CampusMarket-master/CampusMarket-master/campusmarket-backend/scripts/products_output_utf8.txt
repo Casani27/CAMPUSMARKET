@@ -1,0 +1,6 @@
+Total productos: 4
+
+ID: 1 | Vendedor: 1 | Nombre: Tacos de Pastor
+ID: 3 | Vendedor: 1 | Nombre: Brownie Triple Chocolate
+ID: 2 | Vendedor: 1 | Nombre: Coca Cola 600ml
+ID: 4 | Vendedor: 1 | Nombre: jkdhkvd

@@ -1,0 +1,16 @@
+[
+  {
+    "ID_Usuario": 1,
+    "Email": "jorge@gmail.com",
+    "Nombre": "Jorge",
+    "Rol": "Comprador",
+    "Estado_Cuenta": "Activa"
+  },
+  {
+    "ID_Usuario": 2,
+    "Email": "daniela@gmail.com",
+    "Nombre": "Daniela",
+    "Rol": "Vendedor",
+    "Estado_Cuenta": "Activa"
+  }
+]

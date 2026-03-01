@@ -1,0 +1,9 @@
+--- REVISANDO TABLA VENDEDOR ---
+{"ID_Vendedor":1,"ID_Usuario":2,"Nombre_Tienda":"La Tienda de Daniela","Descripcion_Tienda":"Productos frescos del campus","Estado_Tienda":null,"Tiempo_Arrepentimiento_Min":null,"Tiempo_Retraso_Comida_Min":null,"PayPal_Email":"sb-facilitator@pixelperfect.com","Banner_URL":null,"Numero_Tarjeta":"1111222233334444","Nombre_Banco":"BBVA","Nombre_Cuenta":"Daniela","Transferencia_Activo":true,"PayPal_Activo":true}
+--- INSERTANDO A DANIELA EN VENDEDOR ---
+Error insertando en vendedor: null value in column "ID_Usuario" of relation "vendedor" violates not-null constraint
+Detalle: Failing row contains (2, null, null, null, En Linea, 5, 15, null, null, null, null, null, f, f).
+--- ACTUALIZANDO TABLA PRODUCTO ---
+Error actualizando producto: insert or update on table "producto" violates foreign key constraint "producto_ID_Vendedor_fkey"
+--- ACTUALIZANDO TABLA PEDIDO ---
+Error actualizando pedido: insert or update on table "pedido" violates foreign key constraint "pedido_ID_Vendedor_fkey"

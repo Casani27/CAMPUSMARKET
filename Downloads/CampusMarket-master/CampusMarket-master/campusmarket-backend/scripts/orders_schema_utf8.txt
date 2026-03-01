@@ -1,0 +1,29 @@
+
+Table: pedido
+- ID_Pedido (integer)
+- ID_Comprador (integer)
+- ID_Vendedor (integer)
+- Estado_Pedido (text)
+- Precio_Total (numeric)
+- Metodo_Pago (text)
+- PayPal_Transaction_ID (text)
+- QR_Token (text)
+- Fecha_Creacion (timestamp without time zone)
+- Fecha_Actualizacion (timestamp without time zone)
+- Confirmacion_Vendedor (boolean)
+- Confirmacion_Comprador (boolean)
+
+Table: detalle_pedido
+- ID_Detalle (integer)
+- ID_Pedido (integer)
+- ID_Producto (integer)
+- Cantidad (integer)
+- Precio_Unitario (numeric)
+
+Table: historial_pedido
+- ID_Historial (integer)
+- ID_Pedido (integer)
+- Estado_Anterior (text)
+- Estado_Nuevo (text)
+- Actor (text)
+- Fecha_Cambio (timestamp without time zone)

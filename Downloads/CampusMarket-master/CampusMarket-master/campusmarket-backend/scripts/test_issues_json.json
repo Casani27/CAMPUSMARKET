@@ -1,0 +1,28 @@
+{
+  "productosDaniela": [
+    {
+      "ID_Producto": 2,
+      "Nombre": "Coca Cola 600ml",
+      "Activo": true
+    },
+    {
+      "ID_Producto": 4,
+      "Nombre": "jkdhkvd",
+      "Activo": true
+    }
+  ],
+  "notificacionesJorge": [
+    {
+      "ID_Notificacion": 2,
+      "Mensaje": "Pedido #1 registrado. Pago pendiente en efectivo por $18.",
+      "Fecha": "2026-02-28T20:39:28.279Z"
+    }
+  ],
+  "reportes": [
+    {
+      "ID_Reporte": 4,
+      "Estado": "Resuelto",
+      "ID_Emisor": 1
+    }
+  ]
+}

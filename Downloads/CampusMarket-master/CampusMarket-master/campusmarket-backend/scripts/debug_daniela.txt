@@ -1,0 +1,10 @@
+--- USUARIOS ---
+ID: 1 | Rol: Comprador | Nombre: Jorge | Email: jorge@gmail.com
+ID: 2 | Rol: Vendedor | Nombre: Daniela | Email: daniela@gmail.com
+ID: 3 | Rol: Administrador | Nombre: Norma | Email: admin@gmail.com
+
+--- PRODUCTOS ---
+ProductoID: 1 | ID_Vendedor: 1 | Nombre: Tacos de Pastor | Precio: 45.00
+ProductoID: 3 | ID_Vendedor: 1 | Nombre: Brownie Triple Chocolate | Precio: 25.00
+ProductoID: 2 | ID_Vendedor: 1 | Nombre: Coca Cola 600ml | Precio: 18.00
+ProductoID: 4 | ID_Vendedor: 1 | Nombre: jkdhkvd | Precio: 3333.00

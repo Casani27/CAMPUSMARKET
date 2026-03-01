@@ -1,0 +1,30 @@
+﻿node.exe : 
+[1m[33mNode packages 
+may not be installed. 
+Try installing with 
+'npm 
+install'.[39m[22m
+En línea: 1 Carácter: 1
++ & "C:\nvm4w\nodejs/no
+de.exe" "C:\nvm4w\nodej
+s/node_modules/npm/bin/
+np ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: ([1m[33mNode   
+  p...all'.[39m[2    
+2m:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+[1m[31mError: Could 
+not find the '@angular/
+build:application' 
+builder's node 
+package.[39m[22m

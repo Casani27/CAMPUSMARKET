@@ -1,0 +1,3 @@
+Numero de reportes en la BD: 0
+Insertando reporte de prueba para que Daniela pueda ver los botones...
+Reporte insertado exitosamente.
